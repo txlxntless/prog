@@ -3,7 +3,6 @@
 #include <fstream>
 #include <iostream>
 #include <numeric>
-
 using namespace std;
 
 vector<int> readFromFile(const string& filename) {
