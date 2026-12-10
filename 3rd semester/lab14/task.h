@@ -20,6 +20,6 @@ void task2_evenAnalysis(const std::vector<int>& vec);
 void task3_sortVector(std::vector<int>& vec);
 
 // 4: перестановка первого и последнего элементов
-void task4_swapFirstLast(std::vector<int>& vec);
+void task4_swapFirstNLast(std::vector<int>& vec);
 
 #endif
