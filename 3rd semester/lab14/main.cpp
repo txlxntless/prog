@@ -4,7 +4,8 @@
 using namespace std;
 
 int main() {
-    setlocale(LC_ALL, "Russian");
+    system("chcp 65001 > nul");
+    setlocale(LC_ALL, ".UTF8");
 
     const string filename = "input.txt";
     vector<int> numbers = readFromFile(filename);
