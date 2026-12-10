@@ -95,7 +95,7 @@ void task3_sortVector(vector<int>& vec) {
     printVector(vec, "Отсортированный набор данных");
 }
 
-void task4_swapFirstLast(vector<int>& vec) {
+void task4_swapFirstNLast(vector<int>& vec) {
     cout << "\n>>> Задание 4" << endl;
     if (vec.size() < 2) {
         cout << "Недостаточно элементов для перестановки." << endl;
