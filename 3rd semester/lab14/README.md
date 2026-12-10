@@ -26,5 +26,5 @@
 - `tasks.cpp` — реализация алгоритмов обработки вектора.
 - `input.txt` — файл с исходными целыми числами.
 
-**Вывод в консоли:**
+## Вывод в консоли:
 <img width="636" height="487" alt="image" src="https://github.com/user-attachments/assets/f2fae5f7-6d74-4132-a9a6-b1809fdce4d9" />
