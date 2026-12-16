@@ -27,3 +27,5 @@
 4. Нажмите **Ctrl + R** (или кнопку *Запустить*) для сборки и запуска приложения.
 
 ## Реализация програм
+<img width="782" height="259" alt="image" src="https://github.com/user-attachments/assets/3ca95ac6-c718-4423-88ec-81c9418c4c40" />
+<img width="792" height="243" alt="image" src="https://github.com/user-attachments/assets/7555c82a-e732-430a-bdf9-2627d2ee4560" />
