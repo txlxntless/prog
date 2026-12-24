@@ -6,7 +6,7 @@
 PaintCanvas::PaintCanvas(QWidget *parent)
     : QWidget(parent)
 {
-    // Заливаем начальный холст белым цветом
+    // Заливаем холст белым цветом
     canvasImage = QImage(800, 600, QImage::Format_RGB32);
     canvasImage.fill(Qt::white);
 }
@@ -47,7 +47,7 @@ void PaintCanvas::mousePressEvent(QMouseEvent *event)
         isDrawing = true;
         drawAt(lastPoint);
     } else if (event->button() == Qt::RightButton) {
-        // Щелчок ПКМ открывает диалог выбора цвета пера
+        // Щелчок ПКМ открывает выбор цвета пера
         QColor chosenColor = QColorDialog::getColor(penColor, this, "Выберите цвет пера");
         if (chosenColor.isValid()) {
             penColor = chosenColor;
@@ -81,12 +81,12 @@ void PaintCanvas::drawAt(const QPoint &endPoint)
         painter.setPen(QPen(penColor, penWidth, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin));
         painter.drawLine(lastPoint, endPoint);
     } else if (currentStyle == BrushStyle::Circle) {
-        // 2. Кружки
+        // 2. Круги
         painter.setPen(Qt::NoPen);
         painter.setBrush(penColor);
         painter.drawEllipse(endPoint, penWidth, penWidth);
     } else if (currentStyle == BrushStyle::Square) {
-        // 3. Квадратики
+        // 3. Квадраты
         painter.setPen(Qt::NoPen);
         painter.setBrush(penColor);
         painter.drawRect(endPoint.x() - penWidth, endPoint.y() - penWidth,
