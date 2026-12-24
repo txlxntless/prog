@@ -22,4 +22,4 @@
 
 ## Реализация
 <img width="793" height="627" alt="image" src="https://github.com/user-attachments/assets/099b0041-8b38-483d-ba70-fb012a7e40cd" />
-<img width="792" height="624" alt="image" src="https://github.com/user-attachments/assets/2bca746e-95bc-4e2f-ac92-78db6e3ce684" />
+<img width="1302" height="872" alt="image" src="https://github.com/user-attachments/assets/93c8bdd5-8336-4fcc-b46c-4a43bd286975" />
